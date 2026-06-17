@@ -23,8 +23,8 @@ export default function Hero() {
     >
       {/* Background glow blobs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#E65C00] opacity-5 rounded-full blur-[120px]" />
-        <div className="absolute top-1/3 left-1/4 w-[300px] h-[300px] bg-[#FF7A2F] opacity-5 rounded-full blur-[80px]" />
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#4A7C59] opacity-5 rounded-full blur-[120px]" />
+        <div className="absolute top-1/3 left-1/4 w-[300px] h-[300px] bg-[#8DB33A] opacity-5 rounded-full blur-[80px]" />
       </div>
 
       <div className="relative z-10 flex flex-col items-center text-center max-w-4xl mx-auto">
@@ -33,7 +33,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="mb-6 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#111111] border border-[#222222]"
+          className="mb-6 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0D1A0D] border border-[#1A2A1A]"
         >
           <span className="w-2 h-2 rounded-full bg-[#10B981] animate-pulse" />
           <span className="text-sm font-medium text-[#9CA3AF]">Available for Work</span>
@@ -46,9 +46,9 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="mb-8 relative"
         >
-          <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden border-2 border-[#E65C00] glow-orange flex items-center justify-center bg-[#111111]">
+          <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden border-2 border-[#4A7C59] glow-green flex items-center justify-center bg-[#0D1A0D]">
             {imgError ? (
-              <span className="text-3xl font-bold text-[#E65C00]">VJE</span>
+              <span className="text-3xl font-bold text-[#4A7C59]">VJE</span>
             ) : (
               <img
                 src="/profile.jpg"
@@ -100,7 +100,7 @@ export default function Hero() {
         >
           <button
             onClick={scrollToProjects}
-            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#E65C00] hover:bg-[#FF7A2F] text-white font-semibold text-base transition-all duration-200 hover:shadow-lg hover:shadow-orange-500/30 hover:-translate-y-0.5"
+            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#4A7C59] hover:bg-[#6B8F3E] text-white font-semibold text-base transition-all duration-200 hover:shadow-lg hover:shadow-[#4A7C59]/30 hover:-translate-y-0.5"
           >
             View My Work
             <ArrowDown size={18} />
@@ -109,7 +109,7 @@ export default function Hero() {
             href="https://drive.google.com/file/d/1PiFni1Anl5guKS26FyXS9muz9Agk9QOk/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full border border-[#E65C00] text-[#E65C00] hover:bg-[#E65C00] hover:text-white font-semibold text-base transition-all duration-200 hover:-translate-y-0.5"
+            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full border border-[#4A7C59] text-[#4A7C59] hover:bg-[#4A7C59] hover:text-white font-semibold text-base transition-all duration-200 hover:-translate-y-0.5"
           >
             <Download size={18} />
             Download Resume
@@ -129,7 +129,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.7 + i * 0.1 }}
-              className="flex flex-col items-center p-4 rounded-xl bg-[#111111] border border-[#222222]"
+              className="flex flex-col items-center p-4 rounded-xl bg-[#0D1A0D] border border-[#1A2A1A]"
             >
               <span className="text-2xl sm:text-3xl font-bold gradient-text">{stat.value}</span>
               <span className="text-xs sm:text-sm text-[#9CA3AF] text-center mt-1 leading-snug">{stat.label}</span>

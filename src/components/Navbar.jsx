@@ -33,7 +33,7 @@ export default function Navbar() {
       transition={{ duration: 0.5, ease: 'easeOut' }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#0A0A0A]/95 backdrop-blur-md border-b border-[#222222] shadow-lg'
+          ? 'bg-[#0A0A0A]/95 backdrop-blur-md border-b border-[#1A2A1A] shadow-lg'
           : 'bg-transparent'
       }`}
     >
@@ -67,7 +67,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={(e) => { e.preventDefault(); handleNavClick('#contact') }}
-              className="hidden md:inline-flex items-center px-5 py-2 rounded-full bg-[#E65C00] hover:bg-[#FF7A2F] text-white text-sm font-semibold transition-all duration-200 hover:shadow-lg hover:shadow-orange-500/25"
+              className="hidden md:inline-flex items-center px-5 py-2 rounded-full bg-[#4A7C59] hover:bg-[#6B8F3E] text-white text-sm font-semibold transition-all duration-200 hover:shadow-lg hover:shadow-[#4A7C59]/25"
             >
               Hire Me
             </a>
@@ -90,7 +90,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="md:hidden bg-[#111111] border-b border-[#222222] overflow-hidden"
+            className="md:hidden bg-[#0D1A0D] border-b border-[#1A2A1A] overflow-hidden"
           >
             <div className="px-4 py-4 flex flex-col gap-4">
               {navLinks.map((link) => (
@@ -106,7 +106,7 @@ export default function Navbar() {
               <a
                 href="#contact"
                 onClick={(e) => { e.preventDefault(); handleNavClick('#contact') }}
-                className="mt-2 inline-flex justify-center items-center px-5 py-2.5 rounded-full bg-[#E65C00] hover:bg-[#FF7A2F] text-white text-sm font-semibold transition-colors"
+                className="mt-2 inline-flex justify-center items-center px-5 py-2.5 rounded-full bg-[#4A7C59] hover:bg-[#6B8F3E] text-white text-sm font-semibold transition-colors"
               >
                 Hire Me
               </a>

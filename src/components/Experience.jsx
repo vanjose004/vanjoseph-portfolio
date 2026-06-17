@@ -62,26 +62,26 @@ function TimelineItem({ item, index }) {
       className="relative pl-8 pb-10 last:pb-0"
     >
       {/* Vertical line */}
-      <div className="absolute left-0 top-0 bottom-0 w-px bg-[#222222]" />
+      <div className="absolute left-0 top-0 bottom-0 w-px bg-[#1A2A1A]" />
 
       {/* Dot */}
       <motion.div
         initial={{ scale: 0 }}
         animate={isInView ? { scale: 1 } : {}}
         transition={{ duration: 0.4, delay: index * 0.1 + 0.2 }}
-        className="absolute left-[-5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#E65C00] ring-4 ring-[#0A0A0A]"
+        className="absolute left-[-5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#4A7C59] ring-4 ring-[#0A0A0A]"
       />
 
       {/* Content */}
-      <div className="bg-[#111111] border border-[#222222] rounded-xl p-5 hover:border-[#E65C00]/40 transition-colors duration-300">
-        <span className="text-[#E65C00] text-xs font-semibold uppercase tracking-wider">{item.period}</span>
+      <div className="bg-[#0D1A0D] border border-[#1A2A1A] rounded-xl p-5 hover:border-[#4A5C2A] transition-colors duration-300">
+        <span className="text-[#8DB33A] text-xs font-semibold uppercase tracking-wider">{item.period}</span>
         <h3 className="text-white font-bold text-base mt-1 mb-0.5">{item.role}</h3>
         <p className="text-[#9CA3AF] text-sm mb-3">{item.company}</p>
         {item.bullets.length > 0 && (
           <ul className="space-y-1.5">
             {item.bullets.map((b) => (
               <li key={b} className="flex items-start gap-2 text-[#9CA3AF] text-sm">
-                <span className="text-[#E65C00] mt-1 flex-shrink-0">›</span>
+                <span className="text-[#4A7C59] mt-1 flex-shrink-0">›</span>
                 {b}
               </li>
             ))}
@@ -97,7 +97,7 @@ export default function Experience() {
   const isInView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section id="experience" className="py-24 px-4 bg-[#111111]/30">
+    <section id="experience" className="py-24 px-4 bg-[#0D1A0D]/30">
       <div className="max-w-3xl mx-auto">
         <motion.div
           ref={ref}
@@ -107,7 +107,7 @@ export default function Experience() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl sm:text-[32px] font-bold text-white mb-3">Work Experience</h2>
-          <div className="w-16 h-1 bg-[#E65C00] mx-auto rounded-full" />
+          <div className="w-16 h-1 bg-[#4A7C59] mx-auto rounded-full" />
         </motion.div>
 
         <div>

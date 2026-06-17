@@ -5,19 +5,19 @@ import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react'
 
 const contactDetails = [
   {
-    icon: <Mail size={18} className="text-[#E65C00]" />,
+    icon: <Mail size={18} className="text-[#4A7C59]" />,
     label: 'Email',
     value: 'vanjose004@gmail.com',
     href: 'mailto:vanjose004@gmail.com',
   },
   {
-    icon: <Phone size={18} className="text-[#E65C00]" />,
+    icon: <Phone size={18} className="text-[#4A7C59]" />,
     label: 'Phone / WhatsApp',
     value: '+63 948-599-2866',
     href: 'tel:+639485992866',
   },
   {
-    icon: <MapPin size={18} className="text-[#E65C00]" />,
+    icon: <MapPin size={18} className="text-[#4A7C59]" />,
     label: 'Location',
     value: 'Sta. Clara, Santa Maria, Bulacan, Philippines',
     href: null,
@@ -40,11 +40,11 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-3xl sm:text-[32px] font-bold text-white mb-3">Let's Work Together</h2>
-          <div className="w-16 h-1 bg-[#E65C00] mx-auto rounded-full mb-5" />
+          <div className="w-16 h-1 bg-[#4A7C59] mx-auto rounded-full mb-5" />
           <p className="text-[#9CA3AF] text-base mb-5">
             Available for full-time remote work, freelance projects, and long-term collaborations.
           </p>
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#111111] border border-[#222222] mb-12">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0D1A0D] border border-[#1A2A1A] mb-12">
             <span className="w-2 h-2 rounded-full bg-[#10B981] animate-pulse" />
             <span className="text-sm font-medium text-[#10B981]">Available for Work</span>
           </div>
@@ -59,9 +59,9 @@ export default function Contact() {
         >
           <a
             href="mailto:vanjose004@gmail.com"
-            className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#E65C00] hover:bg-[#FF7A2F]
+            className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#4A7C59] hover:bg-[#6B8F3E]
                        text-white font-semibold text-base transition-all duration-200
-                       hover:shadow-lg hover:shadow-orange-500/30 hover:-translate-y-0.5"
+                       hover:shadow-lg hover:shadow-[#4A7C59]/30 hover:-translate-y-0.5"
           >
             <Mail size={20} />
             Email Me
@@ -70,8 +70,8 @@ export default function Contact() {
             href="https://wa.me/639485992866"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full border border-[#E65C00]
-                       text-[#E65C00] hover:bg-[#E65C00] hover:text-white font-semibold text-base
+            className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full border border-[#4A7C59]
+                       text-[#4A7C59] hover:bg-[#4A7C59] hover:text-white font-semibold text-base
                        transition-all duration-200 hover:-translate-y-0.5"
           >
             <MessageCircle size={20} />
@@ -89,7 +89,7 @@ export default function Contact() {
           {contactDetails.map((item) => (
             <div
               key={item.label}
-              className="flex items-center gap-4 p-4 rounded-xl bg-[#111111] border border-[#222222] text-left"
+              className="flex items-center gap-4 p-4 rounded-xl bg-[#0D1A0D] border border-[#1A2A1A] text-left"
             >
               <div className="flex-shrink-0">{item.icon}</div>
               <div>
@@ -97,7 +97,7 @@ export default function Contact() {
                 {item.href ? (
                   <a
                     href={item.href}
-                    className="text-white text-sm font-medium hover:text-[#E65C00] transition-colors"
+                    className="text-white text-sm font-medium hover:text-[#8DB33A] transition-colors"
                   >
                     {item.value}
                   </a>

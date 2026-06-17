@@ -59,11 +59,11 @@ function ProjectCard({ project, index }) {
       animate={isInView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.5, delay: (index % 2) * 0.1 }}
       whileHover={{ y: -6 }}
-      className="flex flex-col p-6 rounded-2xl bg-[#111111] border border-[#222222] hover:border-[#E65C00]
-                 transition-all duration-300 glow-orange-hover group"
+      className="flex flex-col p-6 rounded-2xl bg-[#0D1A0D] border border-[#1A2A1A] hover:border-[#4A7C59]
+                 transition-all duration-300 glow-green-hover group"
     >
       <div className="text-4xl mb-4">{project.icon}</div>
-      <h3 className="text-white font-bold text-lg mb-3 group-hover:text-[#E65C00] transition-colors leading-snug">
+      <h3 className="text-white font-bold text-lg mb-3 group-hover:text-[#8DB33A] transition-colors leading-snug">
         {project.title}
       </h3>
       <p className="text-[#9CA3AF] text-sm leading-relaxed mb-5 flex-1">{project.description}</p>
@@ -73,7 +73,7 @@ function ProjectCard({ project, index }) {
         {project.tech.map((t) => (
           <span
             key={t}
-            className="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#333333] text-[#9CA3AF] text-xs font-medium"
+            className="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#1A2A1A] text-[#9CA3AF] text-xs font-medium"
           >
             {t}
           </span>
@@ -85,8 +85,8 @@ function ProjectCard({ project, index }) {
         href={project.link}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#E65C00] text-[#E65C00]
-                   hover:bg-[#E65C00] hover:text-white text-sm font-semibold transition-all duration-200 self-start"
+        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#4A7C59] text-[#4A7C59]
+                   hover:bg-[#4A7C59] hover:text-white text-sm font-semibold transition-all duration-200 self-start"
       >
         View Live
         <ExternalLink size={14} />
@@ -110,7 +110,7 @@ export default function Projects() {
           className="text-center mb-6"
         >
           <h2 className="text-3xl sm:text-[32px] font-bold text-white mb-3">Live Projects in Production</h2>
-          <div className="w-16 h-1 bg-[#E65C00] mx-auto rounded-full mb-4" />
+          <div className="w-16 h-1 bg-[#4A7C59] mx-auto rounded-full mb-4" />
           <p className="text-[#9CA3AF] text-base">All built with Claude Code — live and running</p>
         </motion.div>
 

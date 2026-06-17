@@ -51,16 +51,16 @@ export default function About() {
         {/* Section title */}
         <FadeIn className="text-center mb-16">
           <h2 className="text-3xl sm:text-[32px] font-bold text-white mb-3">About Me</h2>
-          <div className="w-16 h-1 bg-[#E65C00] mx-auto rounded-full" />
+          <div className="w-16 h-1 bg-[#4A7C59] mx-auto rounded-full" />
         </FadeIn>
 
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
           {/* Left: photo + bio */}
           <FadeIn delay={0.1}>
             <div className="flex flex-col items-center lg:items-start gap-8">
-              <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border border-[#222222] glow-orange flex-shrink-0 flex items-center justify-center bg-[#111111]">
+              <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border border-[#4A5C2A] glow-green flex-shrink-0 flex items-center justify-center bg-[#0D1A0D]">
                 {imgError ? (
-                  <span className="text-5xl font-bold text-[#E65C00]">VJE</span>
+                  <span className="text-5xl font-bold text-[#4A7C59]">VJE</span>
                 ) : (
                   <img
                     src="/profile.jpg"
@@ -85,9 +85,9 @@ export default function About() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {whatIDo.map((item, i) => (
               <FadeIn key={item.title} delay={0.15 + i * 0.1}>
-                <div className="p-6 rounded-xl bg-[#111111] border border-[#222222] hover:border-[#E65C00] transition-all duration-300 glow-orange-hover group cursor-default h-full">
+                <div className="p-6 rounded-xl bg-[#0D1A0D] border border-[#1A2A1A] hover:border-[#4A7C59] transition-all duration-300 glow-green-hover group cursor-default h-full">
                   <span className="text-3xl mb-3 block">{item.icon}</span>
-                  <h3 className="text-white font-semibold text-base mb-2 group-hover:text-[#E65C00] transition-colors">
+                  <h3 className="text-white font-semibold text-base mb-2 group-hover:text-[#8DB33A] transition-colors">
                     {item.title}
                   </h3>
                   <p className="text-[#9CA3AF] text-sm leading-relaxed">{item.description}</p>
